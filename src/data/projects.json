@@ -146,6 +146,20 @@
     "featured": true
   },
   {
+    "id": "vlended-xmas-teaser",
+    "title": "Vlended · Xmas Teaser",
+    "client": "Vlended",
+    "rubro": "productos",
+    "featured": true
+  },
+  {
+    "id": "odontologa",
+    "title": "Dra. Patricia Silisqui · Implantología & estética dental",
+    "client": "Dra. Patricia Silisqui",
+    "rubro": "salud",
+    "featured": true
+  },
+  {
     "id": "wil-painting-free-estimate",
     "title": "Wil & Co. Painting · Free estimate",
     "client": "Wil & Co. Painting",

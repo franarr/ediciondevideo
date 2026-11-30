@@ -55,6 +55,22 @@
     "orientation": "vertical",
     "size": 8892706
   },
+  "arcor-navidad": {
+    "source": "arcor-navidad.mp4",
+    "width": 720,
+    "height": 1280,
+    "duration": 20,
+    "orientation": "vertical",
+    "size": 3843733
+  },
+  "arcor-pan-dulce": {
+    "source": "arcor-pan-dulce.mp4",
+    "width": 720,
+    "height": 1280,
+    "duration": 87,
+    "orientation": "vertical",
+    "size": 14248810
+  },
   "arnies-cafe": {
     "source": "arnies_cafe.mp4",
     "width": 406,
@@ -223,6 +239,14 @@
     "orientation": "vertical",
     "size": 5547507
   },
+  "kiosco-golosinas": {
+    "source": "kiosco-golosinas.mp4",
+    "width": 720,
+    "height": 1280,
+    "duration": 24,
+    "orientation": "vertical",
+    "size": 4815478
+  },
   "mac-informacion-financiera": {
     "source": "mac-informacion-financiera.mp4",
     "width": 720,
@@ -286,6 +310,14 @@
     "duration": 24,
     "orientation": "vertical",
     "size": 3930801
+  },
+  "odontologa": {
+    "source": "odontologa.mp4",
+    "width": 720,
+    "height": 1280,
+    "duration": 58,
+    "orientation": "vertical",
+    "size": 11042174
   },
   "outro": {
     "source": "outro.mp4",
@@ -479,6 +511,14 @@
     "orientation": "vertical",
     "size": 4462711
   },
+  "vlended-xmas-teaser": {
+    "source": "vlended-xmas-teaser.mp4",
+    "width": 1280,
+    "height": 720,
+    "duration": 20,
+    "orientation": "horizontal",
+    "size": 4714450
+  },
   "voltra": {
     "source": "voltra.mp4",
     "width": 406,
@@ -526,29 +566,5 @@
     "duration": 23,
     "orientation": "vertical",
     "size": 3645255
-  },
-  "kiosco-golosinas": {
-    "source": "kiosco-golosinas.mp4",
-    "width": 720,
-    "height": 1280,
-    "duration": 24,
-    "orientation": "vertical",
-    "size": 4815478
-  },
-  "arcor-navidad": {
-    "source": "arcor-navidad.mp4",
-    "width": 720,
-    "height": 1280,
-    "duration": 20,
-    "orientation": "vertical",
-    "size": 3843733
-  },
-  "arcor-pan-dulce": {
-    "source": "arcor-pan-dulce.mp4",
-    "width": 720,
-    "height": 1280,
-    "duration": 87,
-    "orientation": "vertical",
-    "size": 14248810
   }
 }
