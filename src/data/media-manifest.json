@@ -391,6 +391,14 @@
     "orientation": "vertical",
     "size": 1313074
   },
+  "sin-escudo": {
+    "source": "sin-escudo.mp4",
+    "width": 960,
+    "height": 720,
+    "duration": 53,
+    "orientation": "horizontal",
+    "size": 8838866
+  },
   "te-explico-el-fenomeno-de-el-nino-en-30-o-40-segundos": {
     "source": "te_explico_el_fenomeno_de_el_nino_en_30_o_40_segundos.mp4",
     "width": 720,
