@@ -367,6 +367,14 @@
     "orientation": "horizontal",
     "size": 3636266
   },
+  "recibida": {
+    "source": "recibida.mp4",
+    "width": 1280,
+    "height": 720,
+    "duration": 39,
+    "orientation": "horizontal",
+    "size": 8404991
+  },
   "rodados-reel4": {
     "source": "rodados_reel4.mp4",
     "width": 406,

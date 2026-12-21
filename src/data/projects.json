@@ -167,6 +167,13 @@
     "featured": true
   },
   {
+    "id": "recibida",
+    "title": "Recibida · Festejo en el Puente Colgante",
+    "client": "",
+    "rubro": "eventos",
+    "featured": true
+  },
+  {
     "id": "wil-painting-free-estimate",
     "title": "Wil & Co. Painting · Free estimate",
     "client": "Wil & Co. Painting",
