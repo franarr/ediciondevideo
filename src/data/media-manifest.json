@@ -311,6 +311,14 @@
     "orientation": "vertical",
     "size": 3930801
   },
+  "milester-plus": {
+    "source": "milester-plus.mp4",
+    "width": 720,
+    "height": 1280,
+    "duration": 40,
+    "orientation": "vertical",
+    "size": 6444639
+  },
   "odontologa": {
     "source": "odontologa.mp4",
     "width": 720,
