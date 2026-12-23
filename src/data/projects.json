@@ -18,46 +18,10 @@
     "views": 815000
   },
   {
-    "id": "meat",
-    "title": "Podcast · ¿Trabaja en Meat House?",
-    "client": "",
-    "rubro": "podcast",
-    "featured": true,
-    "success": true,
-    "views": 600000
-  },
-  {
-    "id": "anos-para-quedarse-pobre",
-    "title": "Gastando un millón al día",
-    "client": "",
-    "rubro": "finanzas",
-    "featured": true,
-    "success": true,
-    "views": 300000
-  },
-  {
-    "id": "hablar-bien",
-    "title": "Cómo hablar bien",
-    "client": "",
-    "rubro": "educacion",
-    "featured": true,
-    "success": true,
-    "views": 290000
-  },
-  {
-    "id": "toyota-corolla",
-    "title": "¿Cuántos Toyota Corolla se compran?",
-    "client": "",
-    "rubro": "finanzas",
-    "featured": true,
-    "success": true,
-    "views": 18500
-  },
-  {
-    "id": "auto-city-group",
-    "title": "Auto City Group · Autos usados",
-    "client": "Auto City Group",
-    "rubro": "vehicular",
+    "id": "milester-plus",
+    "title": "Milester Plus · Tu próximo juego está acá",
+    "client": "Milester Plus",
+    "rubro": "motion",
     "featured": true
   },
   {
@@ -72,69 +36,19 @@
     "success": true
   },
   {
-    "id": "podcast-red-flag-economica",
-    "title": "Podcast · La mayor red flag económica en pareja",
+    "id": "te-explico-el-fenomeno-de-el-nino-en-30-o-40-segundos",
+    "title": "El fenómeno de El Niño en 40 segundos",
     "client": "",
-    "rubro": "podcast",
+    "rubro": "educacion",
     "featured": true,
-    "views": 170000,
-    "viewsPlus": true,
+    "views": 285000,
     "viewsSource": "TikTok",
     "success": true
   },
   {
-    "id": "adivina-negocio-falso-verdadero",
-    "title": "Podcast · ¿Negocio verdadero o falso?",
-    "client": "",
-    "rubro": "podcast",
-    "featured": true
-  },
-  {
-    "id": "contenido-plantilla",
-    "title": "Contenido hecho con plantilla",
-    "client": "",
-    "rubro": "marca-personal",
-    "featured": true
-  },
-  {
-    "id": "cash-management",
-    "title": "IOL · Cash management",
-    "client": "IOL",
-    "rubro": "finanzas",
-    "featured": true
-  },
-  {
-    "id": "outro",
-    "title": "IOL · Conectá tu cuenta",
-    "client": "IOL",
-    "rubro": "finanzas",
-    "featured": true
-  },
-  {
-    "id": "video-19",
-    "title": "Muebles a medida · ¿De catálogo? No, gracias",
-    "client": "",
-    "rubro": "construccion",
-    "featured": true
-  },
-  {
-    "id": "anim-motion",
-    "title": "Correas extensibles para mascotas",
-    "client": "",
-    "rubro": "mascotas",
-    "featured": true
-  },
-  {
-    "id": "kiosco-golosinas",
-    "title": "Kiosco · Cortos de plata",
-    "client": "",
-    "rubro": "productos",
-    "featured": true
-  },
-  {
-    "id": "arcor-navidad",
-    "title": "Arcor · Antes de que lleguen las fiestas",
-    "client": "Arcor",
+    "id": "vlended-xmas-teaser",
+    "title": "Vlended · Xmas Teaser",
+    "client": "Vlended",
     "rubro": "productos",
     "featured": true
   },
@@ -146,10 +60,37 @@
     "featured": true
   },
   {
-    "id": "vlended-xmas-teaser",
-    "title": "Vlended · Xmas Teaser",
-    "client": "Vlended",
-    "rubro": "productos",
+    "id": "podcast-red-flag-economica",
+    "title": "Podcast · La mayor red flag económica en pareja",
+    "client": "",
+    "rubro": "podcast",
+    "featured": true,
+    "views": 170000,
+    "viewsPlus": true,
+    "viewsSource": "TikTok",
+    "success": true
+  },
+  {
+    "id": "cash-management",
+    "title": "IOL · Cash management",
+    "client": "IOL",
+    "rubro": "finanzas",
+    "featured": true
+  },
+  {
+    "id": "meat",
+    "title": "Podcast · ¿Trabaja en Meat House?",
+    "client": "",
+    "rubro": "podcast",
+    "featured": true,
+    "success": true,
+    "views": 600000
+  },
+  {
+    "id": "auto-city-group",
+    "title": "Auto City Group · Autos usados",
+    "client": "Auto City Group",
+    "rubro": "vehicular",
     "featured": true
   },
   {
@@ -167,6 +108,43 @@
     "featured": true
   },
   {
+    "id": "adivina-negocio-falso-verdadero",
+    "title": "Podcast · ¿Negocio verdadero o falso?",
+    "client": "",
+    "rubro": "podcast",
+    "featured": true
+  },
+  {
+    "id": "voltra",
+    "title": "Voltra · AirPods",
+    "client": "Voltra",
+    "rubro": "productos",
+    "featured": true
+  },
+  {
+    "id": "arnies-top-conciertos",
+    "title": "Arnie’s · Top 3 conciertos más recordados",
+    "client": "Arnie’s Café",
+    "rubro": "gastronomia",
+    "featured": true
+  },
+  {
+    "id": "anim-motion",
+    "title": "Correas extensibles para mascotas",
+    "client": "",
+    "rubro": "mascotas",
+    "featured": true
+  },
+  {
+    "id": "anos-para-quedarse-pobre",
+    "title": "Gastando un millón al día",
+    "client": "",
+    "rubro": "finanzas",
+    "featured": true,
+    "success": true,
+    "views": 300000
+  },
+  {
     "id": "recibida",
     "title": "Recibida · Festejo en el Puente Colgante",
     "client": "",
@@ -174,17 +152,24 @@
     "featured": true
   },
   {
-    "id": "milester-plus",
-    "title": "Milester Plus · Tu próximo juego está acá",
-    "client": "Milester Plus",
-    "rubro": "motion",
+    "id": "boyz1",
+    "title": "¿Por qué está gorra?",
+    "client": "Boyz",
+    "rubro": "indumentaria",
     "featured": true
   },
   {
-    "id": "milester-plus-sfx",
-    "title": "Milester Plus · Solo efectos de sonido",
-    "client": "Milester Plus",
-    "rubro": "motion",
+    "id": "outro",
+    "title": "IOL · Conectá tu cuenta",
+    "client": "IOL",
+    "rubro": "finanzas",
+    "featured": true
+  },
+  {
+    "id": "medicos-odontologos",
+    "title": "Odontología: ¿tenés una…?",
+    "client": "",
+    "rubro": "salud",
     "featured": true
   },
   {
@@ -195,6 +180,50 @@
     "featured": true
   },
   {
+    "id": "arcor-navidad",
+    "title": "Arcor · Antes de que lleguen las fiestas",
+    "client": "Arcor",
+    "rubro": "productos",
+    "featured": true
+  },
+  {
+    "id": "contenido-plantilla",
+    "title": "Contenido hecho con plantilla",
+    "client": "",
+    "rubro": "marca-personal",
+    "featured": true
+  },
+  {
+    "id": "hablar-bien",
+    "title": "Cómo hablar bien",
+    "client": "",
+    "rubro": "educacion",
+    "featured": true,
+    "success": true,
+    "views": 290000
+  },
+  {
+    "id": "video-19",
+    "title": "Muebles a medida · ¿De catálogo? No, gracias",
+    "client": "",
+    "rubro": "construccion",
+    "featured": true
+  },
+  {
+    "id": "dermapiel-graphic",
+    "title": "Dermapiel",
+    "client": "Dermapiel",
+    "rubro": "salud",
+    "featured": true
+  },
+  {
+    "id": "milester-plus-sfx",
+    "title": "Milester Plus · Solo efectos de sonido",
+    "client": "Milester Plus",
+    "rubro": "motion",
+    "featured": true
+  },
+  {
     "id": "mac-informacion-financiera",
     "title": "MAC · La información financiera de tu empresa",
     "client": "MAC Auditores & Consultores",
@@ -202,17 +231,69 @@
     "featured": true
   },
   {
+    "id": "ganar-menos-pero-seguro-o-asumir-riesgos",
+    "title": "¿Ganar menos pero seguro?",
+    "client": "",
+    "rubro": "finanzas",
+    "featured": true
+  },
+  {
+    "id": "kiosco-golosinas",
+    "title": "Kiosco · Cortos de plata",
+    "client": "",
+    "rubro": "productos",
+    "featured": true
+  },
+  {
+    "id": "real-state-ia",
+    "title": "Lotes disponibles",
+    "client": "",
+    "rubro": "inmobiliaria",
+    "featured": true
+  },
+  {
+    "id": "toyota-corolla",
+    "title": "¿Cuántos Toyota Corolla se compran?",
+    "client": "",
+    "rubro": "finanzas",
+    "featured": true,
+    "success": true,
+    "views": 18500
+  },
+  {
+    "id": "video3",
+    "title": "Buddy Pets Santa Fe",
+    "client": "Buddy Pets",
+    "rubro": "mascotas",
+    "hero": true,
+    "featured": true
+  },
+  {
+    "id": "animacion-2",
+    "title": "Animación · Argentina vs Inglaterra",
+    "client": "",
+    "rubro": "motion",
+    "featured": true
+  },
+  {
+    "id": "whatsapp-video-2026-06-16-at-18-52-55",
+    "title": "Mismo guion, diferente edición",
+    "client": "",
+    "rubro": "motion",
+    "featured": true
+  },
+  {
+    "id": "arnies-cafe",
+    "title": "Arnie’s Café",
+    "client": "Arnie’s Café",
+    "rubro": "gastronomia",
+    "featured": true
+  },
+  {
     "id": "terreno-plantel-industrial",
     "title": "Terreno ideal para plantel industrial",
     "client": "",
     "rubro": "inmobiliaria"
-  },
-  {
-    "id": "arnies-top-conciertos",
-    "title": "Arnie’s · Top 3 conciertos más recordados",
-    "client": "Arnie’s Café",
-    "rubro": "gastronomia",
-    "featured": true
   },
   {
     "id": "ez-general-construction-cliente",
@@ -227,10 +308,28 @@
     "rubro": "salud"
   },
   {
+    "id": "antesydespues",
+    "title": "Antes y después de la edición",
+    "client": "",
+    "rubro": "educacion"
+  },
+  {
     "id": "wil-painting-look-at-the-wall",
     "title": "Wil & Co. Painting · Look at the wall",
     "client": "Wil & Co. Painting",
     "rubro": "construccion"
+  },
+  {
+    "id": "cosmetica-mendoza-1",
+    "title": "Cosmética · Para empezar",
+    "client": "",
+    "rubro": "belleza"
+  },
+  {
+    "id": "voltra-1",
+    "title": "Voltra · Mini Shaver",
+    "client": "Voltra",
+    "rubro": "productos"
   },
   {
     "id": "apartamentos-inversion",
@@ -245,36 +344,10 @@
     "rubro": "finanzas"
   },
   {
-    "id": "terreno-sps-inversion",
-    "title": "Terreno en SPS · Oportunidad de inversión",
-    "client": "",
-    "rubro": "inmobiliaria"
-  },
-  {
-    "id": "wil-painting-cheapest-contract",
-    "title": "Wil & Co. Painting · The cheapest contract",
-    "client": "Wil & Co. Painting",
-    "rubro": "construccion"
-  },
-  {
-    "id": "voltra",
-    "title": "Voltra · AirPods",
-    "client": "Voltra",
-    "rubro": "productos",
-    "featured": true
-  },
-  {
-    "id": "voltra-1",
-    "title": "Voltra · Mini Shaver",
-    "client": "Voltra",
-    "rubro": "productos"
-  },
-  {
-    "id": "boyz1",
-    "title": "¿Por qué está gorra?",
-    "client": "Boyz",
-    "rubro": "indumentaria",
-    "featured": true
+    "id": "de-estrada",
+    "title": "Le preguntamos al Dr. Estrada",
+    "client": "Dr. Estrada",
+    "rubro": "salud"
   },
   {
     "id": "boyz2",
@@ -283,25 +356,10 @@
     "rubro": "indumentaria"
   },
   {
-    "id": "medicos-odontologos",
-    "title": "Odontología: ¿tenés una…?",
-    "client": "",
-    "rubro": "salud",
-    "featured": true
-  },
-  {
-    "id": "dermapiel-graphic",
-    "title": "Dermapiel",
-    "client": "Dermapiel",
-    "rubro": "salud",
-    "featured": true
-  },
-  {
-    "id": "ganar-menos-pero-seguro-o-asumir-riesgos",
-    "title": "¿Ganar menos pero seguro?",
-    "client": "",
-    "rubro": "finanzas",
-    "featured": true
+    "id": "cerveza-del-rio",
+    "title": "Cerveza del Río",
+    "client": "Cerveza del Río",
+    "rubro": "gastronomia"
   },
   {
     "id": "animacion-1",
@@ -310,60 +368,16 @@
     "rubro": "motion"
   },
   {
-    "id": "animacion-2",
-    "title": "Animación · Argentina vs Inglaterra",
-    "client": "",
-    "rubro": "motion",
-    "featured": true
-  },
-  {
-    "id": "antesydespues",
-    "title": "Antes y después de la edición",
-    "client": "",
-    "rubro": "educacion"
-  },
-  {
-    "id": "arnies-cafe",
-    "title": "Arnie’s Café",
-    "client": "Arnie’s Café",
-    "rubro": "gastronomia",
-    "featured": true
-  },
-  {
-    "id": "cerveza-del-rio",
-    "title": "Cerveza del Río",
-    "client": "Cerveza del Río",
-    "rubro": "gastronomia"
-  },
-  {
     "id": "consultora-2",
     "title": "Consultora · Hoy te quiero contar",
     "client": "",
     "rubro": "finanzas"
   },
   {
-    "id": "consultora-parte2-ivana",
-    "title": "Consultora · Parte 2",
-    "client": "Ivana Berón",
-    "rubro": "finanzas"
-  },
-  {
-    "id": "consultoria-finan",
-    "title": "¿Tus inventarios siempre cuadran?",
+    "id": "real-state2",
+    "title": "Inmobiliaria · Recorrida",
     "client": "",
-    "rubro": "finanzas"
-  },
-  {
-    "id": "cosmetica-mendoza-1",
-    "title": "Cosmética · Para empezar",
-    "client": "",
-    "rubro": "belleza"
-  },
-  {
-    "id": "de-estrada",
-    "title": "Le preguntamos al Dr. Estrada",
-    "client": "Dr. Estrada",
-    "rubro": "salud"
+    "rubro": "inmobiliaria"
   },
   {
     "id": "doctor",
@@ -378,79 +392,14 @@
     "rubro": "educacion"
   },
   {
-    "id": "haciendo-que-artistas-firmen-mis-disenos-hasta-llegar-a-duki",
-    "title": "Hasta que firme Duki",
-    "client": "",
-    "rubro": "marca-personal"
-  },
-  {
-    "id": "medic",
-    "title": "Dos pacientes, un mismo diagnóstico",
-    "client": "",
-    "rubro": "salud"
-  },
-  {
-    "id": "medico-3",
-    "title": "Cuando un médico…",
-    "client": "",
-    "rubro": "salud"
-  },
-  {
-    "id": "medico1-1",
-    "title": "Lo que nadie te cuenta",
-    "client": "",
-    "rubro": "salud"
-  },
-  {
-    "id": "real-state-ia",
-    "title": "Lotes disponibles",
-    "client": "",
-    "rubro": "inmobiliaria",
-    "featured": true
-  },
-  {
-    "id": "real-state1",
-    "title": "Si estás viendo este video",
+    "id": "terreno-sps-inversion",
+    "title": "Terreno en SPS · Oportunidad de inversión",
     "client": "",
     "rubro": "inmobiliaria"
-  },
-  {
-    "id": "real-state2",
-    "title": "Inmobiliaria · Recorrida",
-    "client": "",
-    "rubro": "inmobiliaria"
-  },
-  {
-    "id": "rodados-reel4",
-    "title": "Rodados · Repuestos",
-    "client": "Rodados S.A.",
-    "rubro": "vehicular"
   },
   {
     "id": "si-pasas-muchas-horas-en-la-misma-posicion-te-dejo-estos-3-e",
     "title": "3 ejercicios si pasás horas sentado",
-    "client": "",
-    "rubro": "salud"
-  },
-  {
-    "id": "te-explico-el-fenomeno-de-el-nino-en-30-o-40-segundos",
-    "title": "El fenómeno de El Niño en 40 segundos",
-    "client": "",
-    "rubro": "educacion",
-    "featured": true,
-    "views": 285000,
-    "viewsSource": "TikTok",
-    "success": true
-  },
-  {
-    "id": "un-ano-con-muchos-desafios",
-    "title": "Un año con muchos desafíos",
-    "client": "",
-    "rubro": "salud"
-  },
-  {
-    "id": "videeo4",
-    "title": "Kinesiología · Rehabilitación",
     "client": "",
     "rubro": "salud"
   },
@@ -461,37 +410,46 @@
     "rubro": "finanzas"
   },
   {
+    "id": "medic",
+    "title": "Dos pacientes, un mismo diagnóstico",
+    "client": "",
+    "rubro": "salud"
+  },
+  {
+    "id": "wil-painting-cheapest-contract",
+    "title": "Wil & Co. Painting · The cheapest contract",
+    "client": "Wil & Co. Painting",
+    "rubro": "construccion"
+  },
+  {
     "id": "video2",
     "title": "Así fue como empezó",
     "client": "Buddy Pets",
     "rubro": "mascotas"
   },
   {
-    "id": "video3",
-    "title": "Buddy Pets Santa Fe",
-    "client": "Buddy Pets",
-    "rubro": "mascotas",
-    "hero": true,
-    "featured": true
-  },
-  {
-    "id": "video5",
-    "title": "Se ve…",
-    "client": "",
-    "rubro": "belleza"
-  },
-  {
-    "id": "video6",
-    "title": "Ivana Berón",
+    "id": "consultora-parte2-ivana",
+    "title": "Consultora · Parte 2",
     "client": "Ivana Berón",
-    "rubro": "finanzas",
-    "hero": true
+    "rubro": "finanzas"
   },
   {
-    "id": "video7",
-    "title": "De ser el imperio…",
+    "id": "haciendo-que-artistas-firmen-mis-disenos-hasta-llegar-a-duki",
+    "title": "Hasta que firme Duki",
     "client": "",
-    "rubro": "educacion"
+    "rubro": "marca-personal"
+  },
+  {
+    "id": "medico-3",
+    "title": "Cuando un médico…",
+    "client": "",
+    "rubro": "salud"
+  },
+  {
+    "id": "real-state1",
+    "title": "Si estás viendo este video",
+    "client": "",
+    "rubro": "inmobiliaria"
   },
   {
     "id": "video8",
@@ -501,16 +459,58 @@
     "hero": true
   },
   {
-    "id": "video9",
-    "title": "El Mundial del 78",
+    "id": "consultoria-finan",
+    "title": "¿Tus inventarios siempre cuadran?",
+    "client": "",
+    "rubro": "finanzas"
+  },
+  {
+    "id": "rodados-reel4",
+    "title": "Rodados · Repuestos",
+    "client": "Rodados S.A.",
+    "rubro": "vehicular"
+  },
+  {
+    "id": "video7",
+    "title": "De ser el imperio…",
     "client": "",
     "rubro": "educacion"
   },
   {
-    "id": "whatsapp-video-2026-06-16-at-18-52-55",
-    "title": "Mismo guion, diferente edición",
+    "id": "medico1-1",
+    "title": "Lo que nadie te cuenta",
     "client": "",
-    "rubro": "motion",
-    "featured": true
+    "rubro": "salud"
+  },
+  {
+    "id": "videeo4",
+    "title": "Kinesiología · Rehabilitación",
+    "client": "",
+    "rubro": "salud"
+  },
+  {
+    "id": "video5",
+    "title": "Se ve…",
+    "client": "",
+    "rubro": "belleza"
+  },
+  {
+    "id": "un-ano-con-muchos-desafios",
+    "title": "Un año con muchos desafíos",
+    "client": "",
+    "rubro": "salud"
+  },
+  {
+    "id": "video6",
+    "title": "Ivana Berón",
+    "client": "Ivana Berón",
+    "rubro": "finanzas",
+    "hero": true
+  },
+  {
+    "id": "video9",
+    "title": "El Mundial del 78",
+    "client": "",
+    "rubro": "educacion"
   }
 ]
